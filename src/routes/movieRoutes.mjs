@@ -1,10 +1,9 @@
 import { Router } from "express";
+import { getMovies } from "../controllers/movieController.mjs";
 
 const movieRouter = Router();
 
-movieRouter.get("/movie", (req, res) => {
-    res.json({ movie: "Selmon boi \n" });
-})
+movieRouter.get("/movie", getMovies)
 
 movieRouter.post("/movie", (req, res) => {
     res.json({ movie: "Selmon boi" });

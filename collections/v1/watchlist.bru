@@ -1,0 +1,23 @@
+meta {
+  name: watchlist
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{url}}/watchlist
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmMzZhOTU4YS0wNWY1LTRmMzUtOWUyMy03OThkNDAwZmFkNmYiLCJuYW1lIjoic2F1cmFiaCIsImVtYWlsIjoic2F1cmFiaC5nQGVtYWlsLmNvbSIsImlhdCI6MTc3MTE3Mzk1OSwiZXhwIjoxNzcxNzc4NzU5fQ.XH3i0Qk_tTj04KjuAbePC6k07JPTt-b8R8VE2DWMPiI
+}
+
+body:json {
+  {
+    "movieId": "daeb84e8-9e88-4d20-bf3f-7109a6fbbe71",
+    "status": "PLANNED",
+    "rating": 9
+  }
+}
